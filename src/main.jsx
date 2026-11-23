@@ -13,8 +13,8 @@ if (desk) {
   const appleTitle = document.querySelector('meta[name="apple-mobile-web-app-title"]')
   if (appleTitle) appleTitle.setAttribute("content", "Draw Desk")
   document.getElementById("chatway")?.remove()
-  document.getElementById("crisp-chatbox")?.remove()
-  document.querySelector(".crisp-client")?.remove()
+  document.getElementById("tidio-chat")?.remove()
+  document.querySelector("script[src*='tidio.co']")?.remove()
 }
 if ("serviceWorker" in navigator) {
   navigator.serviceWorker.register("/sw.js").catch(() => {})
