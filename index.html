@@ -4,16 +4,6 @@
     <meta charset="UTF-8" />
     <link rel="preconnect" href="https://code.tidio.co" crossorigin />
     <link rel="dns-prefetch" href="https://code.tidio.co" />
-    <script>
-      (function () {
-        if (location.pathname === "/admin" || location.pathname.indexOf("/admin/") === 0) return
-        var s = document.createElement("script")
-        s.src = "https://code.tidio.co/mjrg5no1qschpi7yptje0m4zfwhvpsyc.js"
-        s.async = true
-        s.fetchPriority = "high"
-        document.head.appendChild(s)
-      })()
-    </script>
     <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=3" />
     <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -72,5 +62,10 @@
   <body>
     <div id="root"></div>
     <script type="module" src="/src/main.jsx"></script>
+    <script>
+      if (location.pathname !== "/admin" && location.pathname.indexOf("/admin/") !== 0) {
+        document.write('<script src="https://code.tidio.co/mjrg5no1qschpi7yptje0m4zfwhvpsyc.js" async><\/script>')
+      }
+    </script>
   </body>
 </html>
