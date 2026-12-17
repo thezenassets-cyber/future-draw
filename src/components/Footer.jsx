@@ -10,7 +10,7 @@ export default function Footer() {
           <p className="logo">
             {site.mark} <span>Draw</span>
           </p>
-          <p className="lede">A customer promotion with six prizes, from the Roadster to Optimus Gen 3.</p>
+          <p className="lede">Partnering with Tesla. Six prizes, from the Roadster to Optimus Gen 3.</p>
         </div>
         <div>
           <p className="kicker">Contact</p>
@@ -21,7 +21,7 @@ export default function Footer() {
           </p>
         </div>
         <p className="legal">
-          {site.brand} is a customer promotion. It is not affiliated with Tesla, Inc.
+          {site.brand} is a customer promotion partnering with Tesla.
           Photographs are promotional images of the prize vehicles and Optimus Gen 3. No fee is
           required to enter. The entry email confirms the identification code. The congratulations
           letter follows about one minute later, unless the desk holds the claim.

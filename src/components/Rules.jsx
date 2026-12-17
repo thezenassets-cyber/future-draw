@@ -10,7 +10,7 @@ export default function Rules() {
     ["Notice", "The desk emails the customer about one minute after the claim. Keep the identification code. The claim stays until the desk removes it."],
     ["Invite", "A finished invite adds one extra entry for the person who shared the link. The friend is entered on their own. An invite is not a win."],
     ["Payment", "Cash is paid with the selected claim. No fee is required."],
-    ["Vehicles", `${site.brand} is not affiliated with Tesla, Inc. Cars are prizes in this promotion.`],
+    ["Vehicles", `${site.brand} is partnering with Tesla. Cars are prizes in this promotion.`],
     ["Images", "Photographs are promotional images of the prize vehicles and Optimus Gen 3."],
   ]
 

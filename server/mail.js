@@ -90,7 +90,7 @@ function frame({ kicker, title, intro, blocks, action, note, banner }) {
             <tr>
               <td class="fd-side" bgcolor="${white}" style="padding:28px ${side} 8px;${paper}">
                 <div style="border-top:4px solid ${red};padding-top:16px;font-family:${ui};font-size:14px;line-height:1.6;color:${ink};">
-                  Future Draw is a customer promotion. It is not affiliated with Tesla, Inc.
+                  Future Draw is a customer promotion partnering with Tesla.
                   <a class="fd-red" href="${site}" style="color:${red};text-decoration:none;">futuredraw.live</a>
                 </div>
               </td>
@@ -405,7 +405,7 @@ export function claimSuccess(record) {
     "Send this link to someone you love. When they finish their own free entry, you receive one extra chance.",
     link,
     "",
-    "Future Draw is a customer promotion. It is not affiliated with Tesla, Inc.",
+    "Future Draw is a customer promotion partnering with Tesla.",
   ].join("\n")
   const html = frame({
     kicker: "Identification",
@@ -489,7 +489,7 @@ function claimNotice(record) {
     "The congratulations letter sends about one minute after this registration, unless the claim is set to Under consideration or Closed. The claim stays until the desk removes it.",
     `Review it at ${desk}.`,
     "",
-    "Future Draw is a customer promotion. It is not affiliated with Tesla, Inc.",
+    "Future Draw is a customer promotion partnering with Tesla.",
   ].join("\n")
   const html = frame({
     kicker: "Desk notice",
@@ -534,7 +534,7 @@ export function selectionLetter(record, link, options = {}) {
     "",
     `Delivery: ${link}`,
     "",
-    "Future Draw is a customer promotion. It is not affiliated with Tesla, Inc.",
+    "Future Draw is a customer promotion partnering with Tesla.",
   ].filter((line, index, lines) => line !== "" || lines[index - 1] !== "").join("\n")
   const html = frame({
     kicker: "Selected claim",
@@ -591,7 +591,7 @@ export function customerNote(record, message, link = "") {
     link ? `Open this link: ${link}` : "",
     "",
     `Identification: ${record.id}`,
-    "Future Draw is a customer promotion. It is not affiliated with Tesla, Inc.",
+    "Future Draw is a customer promotion partnering with Tesla.",
   ].filter((line, index, lines) => line !== "" || lines[index - 1] !== "").join("\n")
   const html = frame({
     kicker: "From the desk",

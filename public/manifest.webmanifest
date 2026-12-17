@@ -2,7 +2,7 @@
   "id": "/",
   "name": "Future Draw",
   "short_name": "Future Draw",
-  "description": "A customer promotion. Enter for a Roadster, Cybertruck, Model S, Model X, Model Y, or Optimus Gen 3. Not affiliated with Tesla, Inc.",
+  "description": "A customer promotion partnering with Tesla. Enter for a Roadster, Cybertruck, Model S, Model X, Model Y, or Optimus Gen 3.",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
